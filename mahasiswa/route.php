@@ -6,7 +6,6 @@ switch ($p) {
 	case 'pengaduan':
 		require_once 'pengaduan.php';
 		break;
-
 	
 	case 'beranda':
 		require_once 'beranda.php';

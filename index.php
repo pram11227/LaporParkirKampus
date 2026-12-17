@@ -38,10 +38,10 @@ if($_POST['clogin']){
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Screen - Spark Admin Premium Bootstrap 5 Admin Dashboard Template</title>
-    
+    <title>AYO LAPOR PARKIR SEMBARANGAN DI LINGKUNGAN KAMPUS</title>
+    <link rel="icon" type="image/png" href="assets/img/logopo.jpg">
     <!-- SEO Optimization -->
-    <meta name="description" content="Login Screen - Spark Admin Premium Bootstrap 5 Admin Dashboard Template">
+    <meta name="description" content="WEBSITE LAPOR PARKIR SEMBARANGAN DI LINGKUNGAN KAMPUS">
     <meta name="author" content="Spark Admin Team">
     
     <!-- Favicon -->
