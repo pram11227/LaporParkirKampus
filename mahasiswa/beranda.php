@@ -1,5 +1,5 @@
 
-
+<main class="app-main">
 <link rel="stylesheet" href="../assets/css/dsbrd.css">
 
 <div class="beranda">
@@ -142,3 +142,4 @@
 
 </div>
 
+</main>

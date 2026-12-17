@@ -1,4 +1,4 @@
-
+<main class="app-main"> 
 <div class="container-fluid py-4">
 
     <style>
@@ -116,3 +116,4 @@
     </div>
 
 </div>
+</main>
