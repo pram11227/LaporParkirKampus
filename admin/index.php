@@ -14,7 +14,7 @@ $db=new Database();
   <!--begin::Head-->
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>SIAKAD | Admin</title>
+    <title>LaporParkirKampus | Admin</title>
 
     <!--begin::Theme Init (prevents flash of incorrect theme on load, #6043)-->
     <script>
