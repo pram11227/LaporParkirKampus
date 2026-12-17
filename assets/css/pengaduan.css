@@ -1,0 +1,63 @@
+
+        .pengaduan-card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .pengaduan-card .card-header {
+            background: white;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .search-box {
+            max-width: 450px;
+            margin-bottom: 20px;
+        }
+
+        .search-box .form-control {
+            border-radius: 7px 0 0 7px;
+            padding: 10px 14px;
+        }
+
+        .search-box .btn {
+            border-radius: 0 7px 7px 0;
+            padding-left: 22px;
+            padding-right: 22px;
+        }
+
+        .table-pengaduan {
+            vertical-align: middle;
+            min-width: 750px;
+        }
+
+        .table-pengaduan thead th {
+            background: #f1f5f9;
+            color: #344054;
+            font-weight: 600;
+            padding: 14px;
+            white-space: nowrap;
+        }
+
+        .table-pengaduan tbody td {
+            padding: 12px;
+            color: #475467;
+        }
+
+        .table-pengaduan tbody tr:hover {
+            background: #f8fbff;
+        }
+
+        .table-pengaduan img {
+            width: 110px !important;
+            height: 90px !important;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .gambar-kosong {
+            color: #999;
+            font-size: 13px;
+        }
